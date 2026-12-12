@@ -1,0 +1,13 @@
+/ {
+	ir_leds {
+		compatible = "gpio-leds";
+
+		ir_led: ir_led {
+			gpios = <&gpio0 9 GPIO_ACTIVE_HIGH>;
+		};
+	};
+
+	aliases {
+		ir-led = &ir_led;
+	};
+};

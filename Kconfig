@@ -1,0 +1,16 @@
+config CAM_IR
+	bool "Multi-camera infrared control"
+	depends on GPIO
+	help
+	  Control cameras with an infrared LED connected to a GPIO pin.
+
+if CAM_IR
+
+config CAM_IR_SHUTTER_DELAY_MS
+	int "Fallback delayed shutter interval"
+	default 2000
+	help
+	  Delay before triggering the shutter for camera models without a
+	  native delayed-shutter command.
+
+endif

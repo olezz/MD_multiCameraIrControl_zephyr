@@ -1,0 +1,4 @@
+name: multi_camera_ir_control
+build:
+  cmake: .
+  kconfig: Kconfig
